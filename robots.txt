@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kovalencia.github.io/sitemap.xml
